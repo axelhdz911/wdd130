@@ -1,27 +1,36 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-:root{
-    
-}
+
+:root {}
+
 nav {
-    background-color: rgb(0, 0, 139);
-    padding: 10px;
+    background-color: rgb(2, 2, 77);
+    padding: 1rem;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
 
 }
+
 nav a {
     color: white;
     display: block;
-    padding: 20px;
-
+    padding: 8px;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: 700;
 }
+
 h1 {
     color: rgb(0, 0, 139);
+    border-bottom: 10px solid black;
 }
+
 img {
-    width: 150px; 
+    width: 150px;
     height: auto;
     border: 1px solid black;
     padding: 2px;
@@ -29,13 +38,18 @@ img {
     float: right;
     margin: 0 0 1rem 1 rem;
 }
+
 p {
     padding: 0px;
 }
-main{
-    max-width: 840px;
+
+main {
+    max-width: 640px;
+    grid-column: 2/3;
+    margin: 1rem;
 }
-aside{
+
+aside {
     width: 20em;
     margin: 1rem;
     border: 1px solid rgb(0 0 0 / 0.2);
@@ -44,18 +58,22 @@ aside{
     color: #333;
     text-align: center;
     position: relative;
+    grid-column: 1/2;
+    grid-row: 1/2;
 }
-aside img{
+
+aside img {
     width: 200px;
     height: auto;
 }
+
 aside h2 {
     position: absolute;
     top: 220px;
     left: 200px;
 }
 
-main img{
+main img {
     width: 150px;
     height: auto;
     border: 1px solid rgb(0 0 0 / 0.2);
@@ -64,16 +82,35 @@ main img{
     float: right;
 }
 
-footer{
-    margin-top: 15px; 
+footer {
+    margin-top: 15px;
     border-top: 1px solid #000;
     text-align: center;
 }
 
+header,
+.grid,
+footer {
+    width: 840px;
+    margin: auto;
+}
+
 /*Class selectors*/
-.box{
+.box {
     margin: 1rem;
     border: 1px solid rgb(0, 0, 0/ 10%);
     background-color: #ddd;
     color: #000;
+}
+
+.grid {
+    display: grid;
+    align-items: center;
+}
+
+aside {
+    width: 20rem;
+    position: relative;
+    grid-column: 1/2;
+    grid-row: 1/2;
 }
