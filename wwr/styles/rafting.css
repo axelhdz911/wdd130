@@ -33,14 +33,14 @@ nav, p, section, article {
     margin: 16px;
     padding: 8px;
 }
-.socialmedia a {
+.social-media a {
     text-decoration: none;
 }
-.socialmedia img {
+.social-media img {
     width: 24px;
     height: auto;
 }
-.socialmedia {
+.social-media {
     display: flex;
   gap: 12px;
   align-items: center;
@@ -53,6 +53,10 @@ nav, p, section, article {
 }
 .hero article{
     position: absolute;
+    bottom: 20px;
+    right: 20px;
+    width: 300px;
+    background-color: rgba(255, 255, 255, 0.85);
 }
 .hero img {
     display: block;
@@ -76,7 +80,21 @@ article {
     float: right;
     width: 125px;
 }
-.boatlogo img {
+.boat-logo img {
     width: 4rem;
     height: auto;
+}
+.boat-logo {
+    display: grid;
+    grid-template-columns: 120px 1fr 1fr;
+    align-items: center;
+}
+.navigation {
+    display: grid;
+    grid-template-columns: 20% 20% 20% 20%;
+    grid-template-rows: 20% 20% 20% 20%;
+    display: flex;
+    list-style: none;
+    flex: 1 1 auto;
+
 }
