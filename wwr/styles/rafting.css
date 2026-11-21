@@ -33,18 +33,19 @@ nav, p, section, article {
     margin: 16px;
     padding: 8px;
 }
-.social-media a {
+.socialmedia {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+.socialmedia a {
     text-decoration: none;
 }
-.social-media img {
+.socialmedia img {
     width: 24px;
     height: auto;
 }
-.social-media {
-    display: flex;
-  gap: 12px;
-  align-items: center;
-}
+
 .hero {
     position: relative;
 }
@@ -63,7 +64,7 @@ nav, p, section, article {
     width: 100%;
     height: auto;
 }
-h1 {
+.hero h1 {
     position: absolute;
     top: 20px;
     width: 100%;
@@ -73,28 +74,40 @@ h1 {
     background-color: var(--secondary-color);
     color: #fff;
 }
-article {
+.hero article {
     position: absolute;
+    bottom: 20px;
+    right: 20px;
+    width: 300px;
+    background-color: var(--secondary-color);
 }
 .hero article img {
     float: right;
     width: 125px;
 }
-.boat-logo img {
+.boatlogo img {
     width: 4rem;
     height: auto;
 }
-.boat-logo {
+.boatlogo {
     display: grid;
     grid-template-columns: 120px 1fr 1fr;
     align-items: center;
 }
 .navigation {
-    display: grid;
-    grid-template-columns: 20% 20% 20% 20%;
-    grid-template-rows: 20% 20% 20% 20%;
     display: flex;
     list-style: none;
     flex: 1 1 auto;
 
 }
+figure {
+    margin: 16px;
+}
+figure img {
+    width: 100%;
+    height: auto;
+}
+figcaption {
+    text-align: center;
+}
+
