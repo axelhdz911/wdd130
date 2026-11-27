@@ -1,0 +1,17 @@
+table{
+    border-collapse: collapse;
+    border: 2px solid grey;
+    letter-spacing: 1px;
+}
+thead tr, tfoot tr {
+    border-radius: 2px;
+    background-color: black;
+    color: #f3f3f3;
+    font-weight: 700;
+    
+}
+th, td {
+    border: 1px solid grey;
+    padding: 8px 12px;
+    text-align: center;
+}
