@@ -187,7 +187,6 @@ legend {
     color: var(--primary-color);
     font-size: 1.2em;
     text-align: center;
-    padding: 1rem;
 }
 
 label, input, button, select, textarea {
