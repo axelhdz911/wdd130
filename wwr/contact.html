@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="This is Axel Hernandez page for WDD130 course. Contact page for about page.">
+    <meta name="author" content="Axel Hernandez">
+    <title>Contact | Rafting Jalisco Co</title>
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+<body>
+     <header class="boatlogo">
+        <img src="images/z-boat.png" alt="logo boat" >
+    <nav>
+        <ul class="navigation">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="trips.html">Trips</a></li>
+            <li><a href="contact.html">Contact Us</a></li>           
+        </ul>
+    </nav>
+        </header>
+    <main>
+        <h1 class="contact-h1">Rafting Jalisco Co</h1>
+        <p></p>
+        <h2 class="contact-h2">Get in touch with us: </h2>
+        <p>Address: 114 Chem. de la Chalouperie, Saint-Laurent-de-l'Île-d'Orléans, QC G0A 3Z0</p>
+        <p> Phone number: 984-123-1234</p>
+        <p>email: jaliscorafting@fakemail.com</p>
+        <div class="contact-area">
+            <div class="map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6167.808372494943!2d-71.01931814035689!3d46.85969909248434!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cb896777b885b63%3A0xdf1143a91dce9578!2sQuatre%20Natures%20-%20Kayak%20de%20mer!5e1!3m2!1ses-419!2sca!4v1795894780642!5m2!1ses-419!2sca" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+        <form>
+            <fieldset>
+                <legend>Contact information and fill form</legend>
+            <div class="form-item label-narrow">
+                <label for="fullname">Name: </label>
+                <input type="text" id="fullname" name="fullname" required>
+            </div>
+            <div class="form-item label-narrow">
+                <label for="useremail">Email: </label>
+                <input type="email" id="useremail" name="useremail" required>
+            </div>
+            <div class="form-item label-wide">
+                <span class="purpose">Message Purpose: </span>
+                <div class="radio-group">
+                    <label for="inquire">
+                    <input type="radio" id="inquire" name="purpose" value="general" required>General Inquiry </label>
+                <label for="reservation">
+                    <input type="radio" id="reservation" name="purpose" value="reservation">Reservation Question </label>
+                <label for="suggestion">
+                    <input type="radio" id="suggestion" name="purpose" value="suggestion">Website Suggestion </label>
+                </div>
+            </div>
+            <div class="form-item">
+                <label for="message">Message: </label>
+                <textarea name="message" id="message" placeholder="Put your message here: " rows="8"></textarea>
+            </div>
+            <div class="form-item checkbox-item">
+                <input type="checkbox" id="subscribe" name="subscribe">
+                <label for="subscribe">Please subscribe me to the monthly newsletter. </label>
+            </div>
+            </fieldset>
+            <button type="submit">Submit</button>
+        </form>
+        </div>
+        <section class="workers">
+            <h2>We are here to serve! </h2>
+            <figure>
+                <img src="images/man.jpg" alt="Worker (Julio) in rafting Jalisco">
+                <figcaption>Julio, Head leader</figcaption>
+            </figure>
+            <figure>
+                <img src="images/girl.jpg" alt="Worker (Meme) in rafting Jalisco">
+                <figcaption>Meme, rafting excursionist expert</figcaption>
+            </figure>
+            <figure>
+                <img src="images/man2.jpg" alt="Worker (Lee) in rafting Jalisco">
+                <figcaption>Lee, health supervisor</figcaption>
+            </figure>
+
+        </section>        
+    </main>
+    <footer>
+        <p>©2026 Rafting Jalisco Co | Axel Hernandez</p>
+        <nav class="socialmedia">
+            <a href="https://www.facebook.com"><img src="images/fb_logo.png" alt="Facebook logo"></a>
+            <a href="https://www.instagram.com"><img src="images/instagram_logo.jpg" alt="Instagram logo"></a>
+            <a href="https://www.linkedin.com"><img src="images/linkedin_logo.jpg" alt="LinkedIn logo"></a>
+        </nav>
+    </footer>
+</body>
+</html>

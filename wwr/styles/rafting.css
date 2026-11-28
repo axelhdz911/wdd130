@@ -68,11 +68,13 @@ nav, p, section, article {
     width: 300px;
     background-color: rgba(255, 255, 255, 0.85);
 }
+
 .hero img {
     display: block;
     width: 100%;
     height: auto;
 }
+
 .hero h1 {
     position: absolute;
     top: 20px;
@@ -82,21 +84,29 @@ nav, p, section, article {
     text-align: center;
     background-color: var(--accent2-color)
 }
+
 .hero article img {
     float: right;
     width: 125px;
 }
+
 .boatlogo img {
     width: 4rem;
     height: auto;
 }
+
+.boatlogo nav {
+    margin-right: 120px;    
+}
+
 .boatlogo {
     display: grid;
-    grid-template-columns: 120px 1fr 1fr;
+    grid-template-columns: 120px 1fr ;
     align-items: center;
 }
 .navigation {
     display: flex;
+    justify-content: flex-end;
     gap: 12px;
     list-style: none;
     flex: 1 1 auto;
@@ -105,6 +115,17 @@ nav, p, section, article {
     text-decoration: none;
     display: flex;
     color: var(--accent2-color);
+}
+
+p {
+    text-align: center;
+}
+
+.contact-h1 {
+    text-align: center;
+}
+.contact-h2 {
+    text-align: center;
 }
 figure {
     margin: 16px;
@@ -125,5 +146,120 @@ figcaption {
     grid-column: 1 / -1;
 }
 .adventure figure{
+    margin: 0;
+}
+
+.workers {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 16px;
+}
+
+.workers h2 {
+    grid-column: 1 / -1;
+}
+
+.workers figure {
+    margin: 0;
+}
+
+form {
+  width: 100%;
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 1rem;
+  border: 1px solid rgb(0 0 0 / 0.1);
+  border-radius: 0.5rem;
+  background-color: #eee;
+  display: grid;
+}
+
+fieldset {
+  display: grid;
+  gap: .5rem;
+  margin: .5rem;
+  border: 1px solid rgb(0 0 0 / 0.2);
+  padding: 1rem;
+}
+
+legend {
+    padding: 8px;
+    color: var(--primary-color);
+    font-size: 1.2em;
+    text-align: center;
+    padding: 1rem;
+}
+
+label, input, button, select, textarea {
+  font-family: Arial;
+}
+
+input, select, textarea {
+    padding: .5rem;
+    font-size: 1em;
+}
+
+input[type="checkbox"] {
+    width: 22px;
+    height: 22px;
+}
+
+button {
+    margin: 8px;
+    background-color: var(--primary-color);
+    color: var(--accent2-color);
+    border: none;
+    border-radius: 8px;
+    padding: .5em;
+    font-size: 1em;
+    cursor: grab;
+}
+
+.form-item {
+    display: grid;
+    align-items: center;
+}
+
+.label-narrow {
+    grid-template-columns: 1fr 2fr;
+}
+
+.label-wide {
+    grid-template-columns: 1fr 3fr;
+    margin: .5rem 0;
+    align-items: start;
+}
+
+.radio-group label {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+}
+input[type="radio"] {
+    width: 18px;
+    height: 18px;
+    margin: 1px;
+}
+
+.checkbox-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.contact-area {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    align-items: start;
+    margin: 8px;
+}
+.map iframe {
+    width: 100%;
+    height: 450px;
+    border: none;
+}
+
+.contact-area form {
+    max-width: none;
     margin: 0;
 }
