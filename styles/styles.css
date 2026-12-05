@@ -27,6 +27,8 @@ nav a {
 h1 {
     color: rgb(0, 0, 139);
     border-bottom: 10px solid black;
+    text-align: center;
+    position: relative;
 }
 
 img {
